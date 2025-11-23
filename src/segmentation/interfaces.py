@@ -1,4 +1,4 @@
-from typing import List, AnyStr
+from typing import AnyStr
 from pathlib import Path
 from dataclasses import dataclass
 
@@ -13,7 +13,7 @@ class SegmentTimestamp:
     caption: str
 
 class CaptionsProcessor:
-    def get_segments(self, vtt_path: Path) -> List[SegmentTimestamp]:
+    def get_segments(self, vtt_path: Path) -> list[SegmentTimestamp]:
         raise NotImplementedError
     
 class ByteGetter:
